@@ -14,7 +14,6 @@ Les membres du groupe sont :
   * Réalisation du modèle conceptuel de données (MCD).
   * Réalisation du modèle logique de données (MLD).
   * Réalisation du diagramme de classes avec Mermaid.
-  * Réalisation du diagramme de flux de données entre le front-end, le back-end et la base de données.
 
 - **Développement de la base de données**
   * Définition des tables, des attributs et des contraintes.
@@ -28,7 +27,7 @@ Les membres du groupe sont :
   * Élaboration de la charte d'organisation et de collaboration.
   * Conception des routes en collaboration avec Ahmad.
 
-### Jephte (Miguel) — Responsable du back-end
+### Jephte — Responsable du back-end
 
 - Conception et développement du back-end.
 - Mise en place de la connexion entre le back-end et la base de données.
@@ -36,7 +35,7 @@ Les membres du groupe sont :
 
 ### Ahmad — Responsable du front-end
 
-- Conception des routes en collaboration avec Manuella.
+- Conception des routes en collaboration avec Manuella et Jephte.
 - Conception et développement du front-end.
 - Rédaction de la documentation technique du front-end.
 
