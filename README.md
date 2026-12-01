@@ -82,6 +82,4 @@ du projet, nous avons défini les règles suivantes :
 9. **Gestion des fichiers :** les fichiers générés, les fichiers
    temporaires et les données sensibles ne doivent pas être
    versionnés sur GitHub.
-
-10. **Maîtrise du code :** chaque membre doit comprendre et
-    être capable d'expliquer le code développé dans sa partie.
+voir la charte du groupe dans le document docs destiné à la documentation
