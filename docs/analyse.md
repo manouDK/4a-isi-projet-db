@@ -1,5 +1,5 @@
 
-# Analyse de la base de données — Pol-eat-heck
+# Analyse de la base de données de Pol-eat-heck
 
 ## 1. Démarche de conception et justification des choix
 
@@ -64,7 +64,7 @@ relationnel constitué de huit tables.
   <em>Figure 2 — Modèle logique de données</em>
 </p>
 
-### 1.3. Diagramme de classes et implémentation
+### 1.3. Diagramme de classes et implementation
 
 À partir du MLD, nous avons réalisé un diagramme
 de classes avec Mermaid afin de documenter les
@@ -73,7 +73,7 @@ structures de données, leurs attributs et leurs relations.
 Le modèle a ensuite été implémenté en SQL sous SQLite,
 conformément aux exigences du projet.
 
-[Consulter le diagramme de classes Mermaid](modele-donnees.md)
+[Consulté le diagramme de classe Mermaid](modele-donnees.md)
 
 ## 2. Analyse de la solution
 
